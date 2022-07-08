@@ -41,12 +41,29 @@ set {_r} to co log
 
 ## 解析结果 从lookpup中获得的数组不能直接被读取，需要通过下面的表达式获得结果
 
-### action id
+### action id 动作ID
 ```
 [the] action[ ]id of %coresult%"
 ```
+结果：1
+结果：0
 
-### 
+### action string 动作名称
 ```
 [the] action[ ]string of %coresult%
+```
+结果：place
+结果：break
+
+### block data 获取方块数据（NBT）
+```
+[the] block[ ]data of %coresult%
+```
+
+示例
+```
+if block data of {_log::%loop-index%} exist: #不能使用is set
+                set {_blockdata} to block data of {_log::%loop-index%}
+            else:
+                set {_blockdata} to "null"
 ```
