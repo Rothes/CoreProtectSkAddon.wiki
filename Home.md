@@ -1,5 +1,7 @@
 Welcome to the CoreProtectSkAddon wiki!
 
+文档持续改进中
+
 # Type 类型
 ## COResult
 数组数据，使用循环 loop-index
@@ -19,6 +21,19 @@ Welcome to the CoreProtectSkAddon wiki!
                         "of %location%"
 ```
 
+## co block lookup 检查方块记录
+```
+
+```
+
+示例：
+```
+set {_log::*} to co block lookup in 1 day of command sender's target block # 必须有数组变量来接收结果
+```
+
+
+---
+
 ## 写入聊天日志
 ```
 [co] log %player%('[s] chat| chat[ted]) %string%
@@ -26,8 +41,10 @@ Welcome to the CoreProtectSkAddon wiki!
 
 例子：
 ```
-set {_r} to co log player's chat r8r8r8
+set {_r} to co log player's chat r8r8r8 # 必须有数组变量来接收结果
 ```
+返回值：boolean
+
 
 ## 写入放置日志
 ```
