@@ -1,5 +1,8 @@
 Welcome to the CoreProtectSkAddon wiki!
 
+# Type 类型
+## COResult
+ 
 # Expression 表达式
 
 ## [co] perform lookup
