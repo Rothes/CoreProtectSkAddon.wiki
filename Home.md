@@ -2,6 +2,7 @@ Welcome to the CoreProtectSkAddon wiki!
 
 # Type 类型
 ## COResult
+数组数据，使用循环 loop-index
  
 # Expression 表达式
 
@@ -36,4 +37,11 @@ set {_r} to co log player's chat r8r8r8
 例子：
 ```
 set {_r} to co log
+```
+
+## 解析结果
+
+### action id
+```
+[the] action[ ]id of %coresult%"
 ```
