@@ -1,1 +1,36 @@
 Welcome to the CoreProtectSkAddon wiki!
+
+# Expression 表达式
+
+## [co] perform lookup
+```
+[co] perform lookup " +
+                        "[in %-timespan%] " +
+                        "[with restrict user[s] %-strings%] " +
+                        "[with exclude user[s] %-strings%] " +
+                        "[with restrict block[s] %-objects%] " +
+                        "[with exclude block[s] %-objects%] " +
+                        "[with action[s] %-integers%] " +
+                        "in %integer% " +
+                        "of %location%"
+```
+
+## 写入聊天日志
+```
+[co] log %player%('[s] chat| chat[ted]) %string%
+```
+
+例子：
+```
+set {_r} to co log player's chat r8r8r8
+```
+
+## 写入放置日志
+```
+[co] log %string%('[s] placement| place[d]) %material% with %blockdata% (of|at) %location%")
+```
+
+例子：
+```
+set {_r} to co log
+```
