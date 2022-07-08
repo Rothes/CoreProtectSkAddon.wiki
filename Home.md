@@ -39,9 +39,14 @@ set {_r} to co log player's chat r8r8r8
 set {_r} to co log
 ```
 
-## 解析结果
+## 解析结果 从lookpup中获得的数组不能直接被读取，需要通过下面的表达式获得结果
 
 ### action id
 ```
 [the] action[ ]id of %coresult%"
+```
+
+### 
+```
+[the] action[ ]string of %coresult%
 ```
