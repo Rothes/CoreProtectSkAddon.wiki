@@ -30,7 +30,7 @@ Welcome to the CoreProtectSkAddon wiki!
 ```
 set {_log::*} to co block lookup in 1 day of command sender's target block # 必须有数组变量来接收结果
 ```
-
+提醒：此方法不存在`world name`
 
 ---
 
