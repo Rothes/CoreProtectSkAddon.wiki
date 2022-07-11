@@ -1,5 +1,3 @@
-Welcome to the CoreProtectSkAddon wiki!
-
 文档持续改进中
 
 # Type 类型
@@ -30,7 +28,7 @@ Welcome to the CoreProtectSkAddon wiki!
 ```
 set {_log::*} to co block lookup in 1 day of command sender's target block # 必须有数组变量来接收结果
 ```
-提醒：此方法不存在`world name`
+提醒：此方法获取的结果不存在`world name`
 
 ---
 
@@ -56,7 +54,8 @@ set {_r} to co log player's chat r8r8r8 # 必须有数组变量来接收结果
 set {_r} to co log
 ```
 
-## 解析结果 从lookpup中获得的数组不能直接被读取，需要通过下面的表达式获得结果
+# 解析结果
+从lookpup中获得的数组不能直接被读取，需要通过下面的表达式获得结果
 
 ### action id 动作ID
 ```
