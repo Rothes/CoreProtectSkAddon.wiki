@@ -78,7 +78,7 @@ set {_r} to co log
 
 示例
 ```
-if block data of {_log::%loop-index%} exist: #不能使用is set
+if block data of {_log::%loop-index%} exist: #不能使用is set <-这是一个错误，已在新版本中修复
                 set {_blockdata} to block data of {_log::%loop-index%}
             else:
                 set {_blockdata} to "null"
